@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المكتبة القانونية — علي الأشعب | Legal Library</title>
+  <meta name="description" content="المكتبة القانونية الشاملة للمحامي علي الأشعب — الدستور، التشريعات المدنية والجزائية والتجارية والإدارية والمراسيم الرئاسية." />
+
+  <!-- Google Fonts: Cairo for Arabic & Inter for English -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navigation Header -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Home">
+        <span class="brand-monogram">ع أ</span>
+        <div class="brand-text">
+          <span class="brand-name" data-ar="علي الأشعب" data-en="Ali Al-Ashaab">علي الأشعب</span>
+          <span class="brand-sub" data-ar="محامٍ ومستشار قانوني" data-en="Attorney at Law">محامٍ ومستشار قانوني</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="index.html#about" data-ar="نبذة تعريفية" data-en="About">نبذة تعريفية</a>
+        <a href="index.html#pillars" data-ar="ما يميز عملي" data-en="Core Pillars">ما يميز عملي</a>
+        <a href="index.html#services" data-ar="الخدمات القانونية" data-en="Services">الخدمات القانونية</a>
+        <a href="index.html#experience" data-ar="المسيرة المهنية" data-en="Experience">المسيرة المهنية</a>
+        <a href="library.html" class="active-nav" data-ar="المكتبة القانونية" data-en="Legal Library">المكتبة القانونية</a>
+        <a href="index.html#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="control-btn" id="langToggle" aria-label="Switch Language">
+          EN
+        </button>
+        <button type="button" class="control-btn icon-btn" id="themeToggle" aria-label="Toggle Theme" title="تبديل المظهر">
+          <span id="themeIcon">☀️</span>
+        </button>
+        <button type="button" class="control-btn menu-btn" id="menuToggle" aria-label="Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="library-section section">
+      <div class="container">
+        <div class="breadcrumb fade-in">
+          <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+          <span>/</span>
+          <span data-ar="المكتبة القانونية" data-en="Legal Library">المكتبة القانونية</span>
+        </div>
+
+        <div class="library-top-bar fade-in">
+          <div>
+            <span class="section-tag" data-ar="المرجع التشريعي والقانوني" data-en="Legislative & Legal Reference">
+              المرجع التشريعي والقانوني
+            </span>
+            <h1 class="section-title" data-ar="المكتبة القانونية" data-en="Legal Library">المكتبة القانونية</h1>
+            <p class="library-subtitle" data-ar="اختر التبويب القانوني المطلوب لاستعراض التشريعات والأنظمة ذات الصلة أو البحث السريع بين التبويبات." data-en="Select a legal category tab to browse relevant legislation and regulations, or filter quickly by keyword.">
+              اختر التبويب القانوني المطلوب لاستعراض التشريعات والأنظمة ذات الصلة أو البحث السريع بين التبويبات.
+            </p>
+          </div>
+
+          <div class="library-search-wrap">
+            <input
+              type="search"
+              id="tabFilterInput"
+              placeholder="ابحث عن تبويب (مثل: المدنية، الجمركية، المراسيم...)"
+              aria-label="Filter Legal Tabs"
+            />
+            <span class="tabs-counter" id="tabsCounter"></span>
+          </div>
+        </div>
+
+        <!-- Tabs Container (Populated with all 39 legal tabs) -->
+        <div class="legal-tabs-wrapper fade-in" id="legalTabsContainer" role="tablist" aria-label="أقسام المكتبة القانونية"></div>
+
+        <!-- Active Tab Content Panel -->
+        <div class="card active-tab-panel fade-in" id="activeTabPanel" role="tabpanel"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p data-ar="© 2026 علي الأشعب — محامٍ ومستشار قانوني. جميع الحقوق محفوظة." data-en="© 2026 Ali Al-Ashaab — Attorney at Law. All rights reserved.">
+        © 2026 علي الأشعب — محامٍ ومستشار قانوني. جميع الحقوق محفوظة.
+      </p>
+      <a href="index.html" class="back-to-top" data-ar="العودة إلى الصفحة الرئيسية ←" data-en="← Back to Home">
+        العودة إلى الصفحة الرئيسية ←
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
